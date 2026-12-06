@@ -1,5 +1,13 @@
 # AI Marketing Skills
 
+<!-- retrovee-portfolio -->
+> **Retrovee workspace**
+>
+> I keep this fork as a reference for Retrovee. Focus: Marketing research and content production.
+>
+> Original project: [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills). The upstream project supplies the tools and documentation below.
+
+
 Get found in AI search (AEO/SEO) and turn it into pipeline. These are open-source skills for Claude Code, Codex, Cursor, and OpenClaw.
 
 ## Install
